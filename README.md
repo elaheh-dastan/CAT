@@ -169,3 +169,7 @@ However, for simple binary tasks, such as determining whether two answers are se
 In our experiments, **G-Eval did not improve pass/fail agreement or reduce prediction instability (flip-flops), despite approximately doubling token consumption.**
 
 Therefore, **I recommend using a direct binary LLM judge for simple evaluations and reserving G-Eval for tasks where multi-step reasoning demonstrably improves evaluation quality.** The choice should be driven by measured performance improvements rather than the assumption that more reasoning produces better judgments.
+
+
+# AWS Challenges
+1. You can connect VS Code to an AWS EC2 instance via SSH. However, during long-running jobs, the AWS session may expire and require reauthentication. In my experience, VS Code fails to handle this reauthentication automatically, causing the connection to drop and interrupting the running job.
