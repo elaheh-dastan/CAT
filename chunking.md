@@ -29,3 +29,9 @@ You might receive fewer results than requested, since multiple chunks may belong
 AWS only attaches the broader context if it contains no more than 10,000 characters.
 
 Also pay attention that your configured maximum chunk size is not necessarily the maximum size of a returned retrieval result.
+
+#### why not embedding the whole table
+If you embed the entire table as a single vector, that embedding represents the overall semantic meaning of the table. Specific information about an individual value may be diluted. So chunking still improves retrieval precision, even though it does not necessarily reduce the context passed to the LLM.
+
+#### conclusion
+Amazon Bedrock Knowledge Bases automatically performs context expansion for eligible parsed pages containing tables or figures. It searches using chunk-level embeddings but can return the entire table or page instead of the matching chunk. This preserves structural relationships and reduces information loss. However, if I require precise row-level retrieval or strict control over context size, I would implement custom chunking using Lambda and disable Bedrock's built-in chunking.
