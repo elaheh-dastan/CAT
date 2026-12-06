@@ -19,3 +19,10 @@ Traditional RAG
 <img width="1212" height="900" alt="traditional-rag" src="https://github.com/user-attachments/assets/5c2cd2aa-5e78-4b3e-9a2d-cd1bbec4f4d5" />
 
 Document B may have low semantic similarity to the original question, despite being essential to answering it. The LLM would then lack the evidence connecting John's policy to dental coverage.
+
+## Multi-Hop Retrieval
+We represent knowledge as interconnected entities.
+
+<img width="660" height="600" alt="graph-rag-represent" src="https://github.com/user-attachments/assets/bd540f1e-6b25-4272-94ce-cb051f4edd12" />
+
+This is one of the primary advantages of Graph RAG.
