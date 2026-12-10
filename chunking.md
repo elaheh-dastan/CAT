@@ -42,3 +42,7 @@ However, for most ordinary tables, I would include the headers in each row-level
 
 #### conclusion
 Amazon Bedrock Knowledge Bases automatically performs context expansion for eligible parsed pages containing tables or figures. It searches using chunk-level embeddings but can return the entire table or page instead of the matching chunk. This preserves structural relationships and reduces information loss. However, if I require precise row-level retrieval or strict control over context size, I would implement custom chunking using Lambda and disable Bedrock's built-in chunking.
+
+
+
+Bedrock Knowledge Bases vs. custom RAG
